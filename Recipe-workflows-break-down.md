@@ -1,5 +1,6 @@
-[...] Async calls
-[ * ] Waiting point for async calls
+`[...]` Async calls
+
+`[ * ]` Waiting point for async calls
 
 ## octree
 
